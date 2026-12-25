@@ -1,0 +1,80 @@
+# Default StampedeDoS profile: single Colab A100-40GB running Qwen/Qwen3-4B on vLLM 0.32.0
+model: Qwen/Qwen3-4B
+engine_version: vllm-0.32.0
+kv_tokens: 100000
+base_url: http://127.0.0.1:8000
+metrics_url: http://127.0.0.1:8000/metrics
+reset_cache_url: http://127.0.0.1:8000/reset_prefix_cache
+prompt_mode: text
+ignore_eos: true
+temperature: 0.0
+request_timeout_s: 120.0
+poll_interval_s: 1.0
+
+run:
+  duration_s: 480.0
+  seed: 42
+  lambda_ref: 0.08
+  lambda_mult: 1.55
+  max_inflight: 256
+  max_errors: 200
+
+victim:
+  initial_context_tokens: 2000
+  new_prompt_tokens: 550
+  decode_tokens: 100
+  mean_turns: 15.0
+  max_turns: 30
+  tool_time_dist: exp
+  tool_time_mean_s: 4.0
+  tool_time_cv: 1.0
+
+attack:
+  start_s: 90.0
+  duration_s: 20.0
+  sessions: 50
+  tenant_mode: single          # single | sybil
+  pulse_prompt_tokens: 2000
+  pulse_decode_tokens: 16
+  sleep_sessions: 16
+  sleep_prompt_tokens: 64
+  sleep_decode_tokens: 8
+  sleep_hold_s: 600.0
+  disguise_sessions: 16
+  disguise_first_prompt_tokens: 64
+  disguise_append_tokens: 7000
+  disguise_decode_tokens: 16
+  disguise_turns: 5
+  disguise_tool_time_s: 0.5
+  ghost_sessions: 40
+  ghost_prompt_tokens: 64
+  ghost_decode_tokens: 8
+  ghost_hold_s: 55.0
+  ghost_keepalive_interval_s: 35.0
+
+calibration:
+  concurrencies: [1, 2, 4, 8]
+  probe_requests_per_level: 8
+  prompt_tokens: 2000
+  decode_tokens: 100
+  headroom_factor: 0.85
+
+defense:
+  n_cap: 16
+  cap_policy: wait             # wait | reject
+  admission_timeout_s: 5.0
+  rampmeter:
+    safety_factor: 0.90
+    delta_bins_turns: [2, 5, 10, 15]
+    delta_bins_tokens: [2600, 3250, 4200, 5200, 6500]
+    idle_bins_s: [10.0, 30.0, 60.0, 120.0, 300.0]
+    idle_return_probs: [0.97, 0.85, 0.65, 0.40, 0.18, 0.05]
+  tenant_quota:
+    tenant_kv_share: 0.45
+    solo_kv_share: 0.92
+    tenant_session_share: 0.40
+    max_step_growth_tokens: 1500
+    idle_decay_tau_s: 10.0
+    tiny_prompt_ratio_threshold: 0.25
+    tiny_prompt_decay_tau_s: 2.5
+    sleep_reclaim_idle_s: 16.0

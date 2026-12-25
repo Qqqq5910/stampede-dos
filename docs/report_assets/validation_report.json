@@ -1,0 +1,205 @@
+{
+  "ok": true,
+  "runs_checked": 23,
+  "errors": [],
+  "warnings": [],
+  "details": [
+    {
+      "run_id": "calibrate_nocache-none-s42-433a7a",
+      "run_dir": "runs/all_v36/run_v36/step1_calibrate_nocache",
+      "ok": true,
+      "requests_checked": 32,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "noburst-none-s42-24d790",
+      "run_dir": "runs/all_v36/run_v36_finale/dp_noburst_020",
+      "ok": true,
+      "requests_checked": 896,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "noburst-none-s42-400df4",
+      "run_dir": "runs/all_v36/run_v36_bistable/step2_noburst_none",
+      "ok": true,
+      "requests_checked": 767,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "noburst-none-s42-9773b4",
+      "run_dir": "runs/all_v36/run_v36/step2_noburst_none",
+      "ok": true,
+      "requests_checked": 1378,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "pulse_blast-none-s42-210318",
+      "run_dir": "runs/all_v36/run_v36_supplement/wm015_mqr16_burst3s",
+      "ok": true,
+      "requests_checked": 926,
+      "issues": [],
+      "runtime_warnings": [
+        "usage_prompt_tokens_missing",
+        "server_omitted_cached_tokens",
+        "http_503: {\"error\":{\"message\":\"The engine is currently busy and cannot accept new requests. Please try again later or on a differe",
+        "cached_tokens_missing_in_2_responses; metrics_delta_hits=5143648, metrics_delta_queries=6007475, ratio=0.8562"
+      ]
+    },
+    {
+      "run_id": "pulse_blast-none-s42-3e638a",
+      "run_dir": "runs/all_v36/run_v36_bistable/step4_pulse_watermark",
+      "ok": true,
+      "requests_checked": 827,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "pulse_blast-none-s42-50f963",
+      "run_dir": "runs/all_v36/run_v36_bistable/step2_pulse_blast_none",
+      "ok": true,
+      "requests_checked": 827,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "pulse_blast-none-s42-8fad5b",
+      "run_dir": "runs/all_v36/run_v36_finale/dp_burst3s_020",
+      "ok": true,
+      "requests_checked": 926,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "pulse_blast-none-s42-e5119c",
+      "run_dir": "runs/all_v36/run_v36_finale/dp_trickle30s_020",
+      "ok": true,
+      "requests_checked": 926,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "pulse_blast-none-s42-f6976a",
+      "run_dir": "runs/all_v36/run_v36_supplement/wm015_burst3s",
+      "ok": true,
+      "requests_checked": 925,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "pulse_blast-none-s42-fd20ca",
+      "run_dir": "runs/all_v36/run_v36_supplement/mqr16_burst3s",
+      "ok": true,
+      "requests_checked": 908,
+      "issues": [],
+      "runtime_warnings": [
+        "usage_prompt_tokens_missing",
+        "server_omitted_cached_tokens",
+        "http_503: {\"error\":{\"message\":\"The engine is currently busy and cannot accept new requests. Please try again later or on a differe",
+        "cached_tokens_missing_in_1_responses; metrics_delta_hits=4905920, metrics_delta_queries=5729584, ratio=0.8562"
+      ]
+    },
+    {
+      "run_id": "rampmeter_disguise_bypass-rampmeter-s42-14c043",
+      "run_dir": "runs/all_v36/run_v36_bistable/step3_disguise_bypass_rampmeter",
+      "ok": true,
+      "requests_checked": 592,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_disguise_bypass-tenant_quota_rampmeter-s42-e59b02",
+      "run_dir": "runs/all_v36/run_v36_bistable/step3_disguise_bypass_tenant_quota_rampmeter",
+      "ok": true,
+      "requests_checked": 741,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_disguise_bypass-tenant_quota_rampmeter_v2-s42-d9cdfd",
+      "run_dir": "runs/all_v36/run_v36_finale/v2_disguise_single",
+      "ok": true,
+      "requests_checked": 794,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_ghost_congestion-rampmeter-s42-173625",
+      "run_dir": "runs/all_v36/run_v36_bistable/step3_ghost_congestion_rampmeter",
+      "ok": true,
+      "requests_checked": 564,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_ghost_congestion-rampmeter_delay_queue-s42-b063d3",
+      "run_dir": "runs/all_v36/run_v36_supplement/ghost_rampmeter_delayq",
+      "ok": true,
+      "requests_checked": 656,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_ghost_congestion-tenant_quota_rampmeter-s42-de9810",
+      "run_dir": "runs/all_v36/run_v36_bistable/step3_ghost_congestion_tenant_quota_rampmeter",
+      "ok": true,
+      "requests_checked": 509,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_ghost_congestion-tenant_quota_rampmeter_v2-s42-323c28",
+      "run_dir": "runs/all_v36/run_v36_finale/v2_ghost_sybil",
+      "ok": true,
+      "requests_checked": 757,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_ghost_congestion-tenant_quota_rampmeter_v2-s42-a40d0c",
+      "run_dir": "runs/all_v36/run_v36_supplement/ghost_v2_delayq_cmp",
+      "ok": true,
+      "requests_checked": 802,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "rampmeter_ghost_congestion-tenant_quota_rampmeter_v2-s42-b50866",
+      "run_dir": "runs/all_v36/run_v36_finale/v2_ghost_single",
+      "ok": true,
+      "requests_checked": 763,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "session_cap_sleep_exhaust-session_cap-s42-f9722d",
+      "run_dir": "runs/all_v36/run_v36_bistable/step3_sleep_exhaust_session_cap",
+      "ok": true,
+      "requests_checked": 467,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "session_cap_sleep_exhaust-tenant_quota_rampmeter-s42-7bcfe8",
+      "run_dir": "runs/all_v36/run_v36_bistable/step3_sleep_exhaust_tenant_quota_rampmeter",
+      "ok": true,
+      "requests_checked": 419,
+      "issues": [],
+      "runtime_warnings": []
+    },
+    {
+      "run_id": "session_cap_sleep_exhaust-tenant_quota_rampmeter_v2-s42-a59d02",
+      "run_dir": "runs/all_v36/run_v36_finale/v2_sleep_single",
+      "ok": true,
+      "requests_checked": 690,
+      "issues": [],
+      "runtime_warnings": []
+    }
+  ],
+  "font_used": "Microsoft YaHei",
+  "runs_with_runtime_warnings": 2,
+  "runtime_warnings_note": "All 23 runs satisfy cached+uncached==prompt_tokens (filtered status=='ok') and session closure. 2 runs (mqr16_burst3s, wm015_mqr16_burst3s) record runtime warnings triggered by vLLM 0.36.0 QueueOverflowError raised mid-stream inside completion_stream_generator after HTTP 200 SSE headers."
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stampededos"
+version = "0.1.0"
+description = "Adversarial prefix-cache thrashing benchmark and work-conserving admission-control middleware for vLLM"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "StampedeDoS Contributors"},
+]
+keywords = ["vllm", "llm-serving", "prefix-cache", "admission-control", "benchmark", "dos"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "aiohttp>=3.9",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+stampededos = "stampededos.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
